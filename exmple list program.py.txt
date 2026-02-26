@@ -1,0 +1,46 @@
+# Menu-driven List Operations Program
+# This program is created to practice list operations in Python
+
+numbers = []
+
+while True:
+    print("\n--- List Menu ---")
+    print("1. Add number")
+    print("2. Remove number")
+    print("3. Show list")
+    print("4. Sort list")
+    print("5. Exit")
+
+    choice = input("Enter choice (1-5): ")
+
+    # Add number to list
+    if choice == "1":
+        num = int(input("Enter number: "))
+        numbers.append(num)
+        print("Updated list:", numbers)
+
+    # Remove number from list
+    elif choice == "2":
+        num = int(input("Enter number to remove: "))
+        if num in numbers:
+            numbers.remove(num)
+            print("Updated list:", numbers)
+        else:
+            print("Number not found in the list")
+
+    # Show list
+    elif choice == "3":
+        print("Current list:", numbers)
+
+    # Sort list
+    elif choice == "4":
+        numbers.sort()
+        print("Sorted list:", numbers)
+
+    # Exit program
+    elif choice == "5":
+        print("Good bye!")
+        break
+
+    else:
+        print("Invalid choice. Please enter between 1 and 5.")
